@@ -2,29 +2,25 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Кабинет</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Мигрант ID</title>
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
-    <link rel="stylesheet" href="style.css?v=5">
+    <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
     <div id="splash-screen" class="screen active">
-        <div class="logo-container">
-            <div class="circle circle-1"></div>
-            <div class="circle circle-2"></div>
-            <div class="circle circle-3"></div>
-            <img src="logo-square.png" alt="" class="logo">
-        </div>
+        <img src="logo-square.png" alt="Мигрант ID" class="logo-splash">
         <h1 id="greeting"></h1>
         <p class="subtitle" data-i="subtitle"></p>
+        <p class="slogan" data-i="slogan"></p>
         <div class="lang-switch" data-switch></div>
+        <button type="button" class="submit-btn start-btn" id="start-btn" data-i="start"></button>
+        <p class="disclaimer splash-note" data-i="disclaimer"></p>
     </div>
 
     <div id="request-block">
-        <header>
-            <div class="header-title">
-                <img src="logo-rect.png" alt="" class="logo-rect">
-            </div>
+        <header class="app-header">
+            <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
         </header>
         <div class="card dark-card form-card">
             <h2 data-i="request_title"></h2>
@@ -32,7 +28,7 @@
             <form id="requestForm">
                 <div class="input-group">
                     <label data-i="fio" for="appFio"></label>
-                    <input type="text" id="appFio" required>
+                    <input type="text" id="appFio" required autocomplete="name">
                 </div>
                 <div class="input-group">
                     <label data-i="birth" for="appBirth"></label>
@@ -48,7 +44,7 @@
                 </div>
                 <div class="input-group">
                     <label data-i="phone" for="appPhone"></label>
-                    <input type="tel" id="appPhone" required>
+                    <input type="tel" id="appPhone" required autocomplete="tel">
                     <p class="card-footer phone-hint" data-i="phone_hint"></p>
                 </div>
                 <div class="input-group">
@@ -72,36 +68,41 @@
                     <input type="checkbox" id="appConsent">
                     <span data-i="consent"></span>
                 </label>
-                <p class="form-error" id="formError"></p>
+                <p class="form-error" id="formError" role="alert"></p>
                 <button type="submit" class="submit-btn" data-i="submit"></button>
             </form>
         </div>
     </div>
 
-    <div id="main-app" class="screen" style="display: none;">
+    <div id="main-app" class="screen">
         <div id="tab-home" class="tab-content active">
-            <header>
-                <div class="header-title"><img src="logo-rect.png" alt="" class="logo-rect"></div>
+            <header class="app-header">
+                <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
             </header>
+            <p class="hello" id="home-hello"></p>
+            <section class="id-card">
+                <p class="id-kicker" data-i="id_card"></p>
+                <p class="id-name" id="home-card-name"></p>
+                <p class="id-note" data-i="not_id"></p>
+            </section>
             <div class="card dark-card">
                 <div class="card-subtitle"><span data-i="your_request"></span> <span class="badge" id="home-badge"></span></div>
                 <h2 id="home-title"></h2>
-                <div class="progress-container"><div class="progress-bar" id="home-progress" style="width: 0;"></div></div>
                 <div class="card-footer" id="home-question"></div>
-                <div class="card-link" id="open-case"></div>
+                <button type="button" class="text-btn" id="open-case"></button>
             </div>
-            <div id="attention-container" style="display: none;">
+            <div id="attention-container">
                 <h3 class="section-title" data-i="need_you"></h3>
                 <div class="task-list" id="attention-list"></div>
             </div>
             <h3 class="section-title" data-i="faq_title"></h3>
             <div id="faq-list"></div>
-            <p class="disclaimer" data-i="faq_note" style="text-align:center;"></p>
+            <p class="disclaimer" data-i="faq_note"></p>
         </div>
 
         <div id="tab-case" class="tab-content">
-            <header>
-                <div class="header-title"><img src="logo-rect.png" alt="" class="logo-rect"></div>
+            <header class="app-header">
+                <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
             </header>
             <div class="card dark-card">
                 <div class="card-subtitle"><span data-i="topic"></span> <span class="badge" id="case-topic"></span></div>
@@ -113,91 +114,101 @@
         </div>
 
         <div id="tab-chat" class="tab-content">
-            <header>
-                <div class="header-title"><img src="logo-rect.png" alt="" class="logo-rect"></div>
+            <header class="app-header">
+                <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
             </header>
-            <div class="card dark-card" style="text-align: center; padding: 40px 20px;">
-                <h2 id="chat-title" style="margin-top: 0;"></h2>
+            <div class="card dark-card center-card">
+                <h2 id="chat-title"></h2>
                 <p class="card-footer" id="chat-text"></p>
-                <button class="submit-btn" id="chat-btn" type="button" style="display:none;"></button>
+                <button class="submit-btn" id="chat-btn" type="button"></button>
             </div>
         </div>
 
         <div id="tab-docs" class="tab-content">
-            <header>
-                <div class="header-title"><img src="logo-rect.png" alt="" class="logo-rect"></div>
+            <header class="app-header">
+                <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
             </header>
             <div class="card dark-card form-card">
-                <h3 style="margin-top:0;" data-i="attach"></h3>
+                <h3 data-i="attach"></h3>
                 <form id="uploadForm">
                     <div class="input-group">
                         <label data-i="which_doc" for="docSelect"></label>
                         <select id="docSelect" class="form-select" required></select>
                     </div>
-                    <div class="input-group" id="customDocGroup" style="display:none;">
+                    <div class="input-group" id="customDocGroup">
                         <label data-i="doc_name" for="documentDescription"></label>
                         <input type="text" id="documentDescription">
                     </div>
                     <button type="submit" class="submit-btn" data-i="continue_send"></button>
                 </form>
-                <p class="card-footer" data-i="upload_hint" style="margin-top:15px; text-align:center;"></p>
+                <p class="card-footer" data-i="upload_hint"></p>
             </div>
             <h3 class="section-title" data-i="your_docs"></h3>
             <div class="task-list" id="uploaded-docs-list"></div>
         </div>
 
         <div id="tab-profile" class="tab-content">
-            <header>
-                <div class="header-title"><img src="logo-rect.png" alt="" class="logo-rect"></div>
+            <header class="app-header">
+                <img src="logo-rect.png" alt="Мигрант ID" class="logo-rect">
             </header>
-            <div class="lang-switch" data-switch style="margin: 0 0 16px;"></div>
-            <div class="card dark-card" style="margin-bottom: 20px;">
-                <h3 style="margin-top:0;" data-i="your_data"></h3>
-                <div style="font-size: 14px; line-height: 1.8;">
-                    <div><strong data-i="fio"></strong> <span id="profile-fio"></span></div>
-                    <div><strong data-i="birth"></strong> <span id="profile-birth"></span></div>
-                    <div><strong data-i="citizenship"></strong> <span id="profile-citizenship"></span></div>
-                    <div><strong data-i="entry"></strong> <span id="profile-entry"></span></div>
-                    <div><strong data-i="phone"></strong> <span id="profile-phone"></span></div>
-                    <div><strong data-i="language"></strong> <span id="profile-lang"></span></div>
-                    <div><strong data-i="topic"></strong> <span id="profile-topic"></span></div>
-                    <div><strong data-i="urgency"></strong> <span id="profile-urgency"></span></div>
-                </div>
+            <section class="id-card">
+                <p class="id-kicker" data-i="id_card"></p>
+                <p class="id-name" id="profile-card-name"></p>
+                <p class="id-note" data-i="not_id"></p>
+            </section>
+            <h3 class="section-title" data-i="language"></h3>
+            <div class="lang-switch" data-switch></div>
+            <h3 class="section-title" data-i="theme"></h3>
+            <div class="theme-switch" role="group">
+                <button type="button" data-theme-choice="system"><span data-i="theme_system"></span></button>
+                <button type="button" data-theme-choice="light"><span data-i="theme_light"></span></button>
+                <button type="button" data-theme-choice="dark"><span data-i="theme_dark"></span></button>
+            </div>
+            <div class="card dark-card">
+                <h3 data-i="your_data"></h3>
+                <dl class="data-list">
+                    <div><dt data-i="fio"></dt><dd id="profile-fio"></dd></div>
+                    <div><dt data-i="birth"></dt><dd id="profile-birth"></dd></div>
+                    <div><dt data-i="citizenship"></dt><dd id="profile-citizenship"></dd></div>
+                    <div><dt data-i="entry"></dt><dd id="profile-entry"></dd></div>
+                    <div><dt data-i="phone"></dt><dd id="profile-phone"></dd></div>
+                    <div><dt data-i="language"></dt><dd id="profile-lang"></dd></div>
+                </dl>
             </div>
             <h3 class="section-title" data-i="official_sites"></h3>
-            <div class="card dark-card" style="margin-bottom: 20px;">
+            <div class="card dark-card">
                 <a class="site-link" href="https://xn--b1aew.xn--p1ai/" target="_blank" rel="noopener"><span data-i="site_mvd"></span></a>
                 <a class="site-link" href="https://xn--l1aqg.xn--p1ai/" target="_blank" rel="noopener"><span data-i="site_mfc"></span></a>
                 <a class="site-link" href="https://xn--b1agjhrfhd.xn--b1ab2a0a.xn--b1aew.xn--p1ai/" target="_blank" rel="noopener"><span data-i="site_migration"></span></a>
-                <p class="disclaimer" data-i="telegram_only" style="margin: 14px 0 0;"></p>
+                <p class="disclaimer" data-i="telegram_only"></p>
             </div>
             <p class="disclaimer" data-i="disclaimer"></p>
         </div>
 
         <nav class="bottom-nav">
-            <div class="nav-item active" data-tab="tab-home">
-                <svg viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+            <button type="button" class="nav-item active" data-tab="tab-home" aria-current="page">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6H10v6H5a1 1 0 0 1-1-1z"/></svg>
                 <span data-i="tab_home"></span>
-            </div>
-            <div class="nav-item" data-tab="tab-case">
-                <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6z"/></svg>
+            </button>
+            <button type="button" class="nav-item" data-tab="tab-case">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm7 1.5V9h4.5"/></svg>
                 <span data-i="tab_case"></span>
-            </div>
-            <div class="nav-item" data-tab="tab-chat">
-                <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+            </button>
+            <button type="button" class="nav-item" data-tab="tab-chat">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg>
                 <span data-i="tab_chat"></span>
-            </div>
-            <div class="nav-item" data-tab="tab-docs">
-                <svg viewBox="0 0 24 24"><path d="M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6z"/></svg>
+            </button>
+            <button type="button" class="nav-item" data-tab="tab-docs">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h6l2 2h8a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1z"/></svg>
                 <span data-i="tab_docs"></span>
-            </div>
-            <div class="nav-item" data-tab="tab-profile">
-                <svg viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            </button>
+            <button type="button" class="nav-item" data-tab="tab-profile">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19.5c1.4-3 3.7-4.5 6.5-4.5s5.1 1.5 6.5 4.5"/></svg>
                 <span data-i="tab_profile"></span>
-            </div>
+            </button>
         </nav>
     </div>
 
-    <script src="app.js?v=7"></script>
+    <script src="app.js?v=8"></script>
 </body>
 </html>

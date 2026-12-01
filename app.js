@@ -25,7 +25,11 @@ const LANG_NAMES = { ru: "Русский", tg: "Тоҷикӣ", uz: "O‘zbekcha"
 
 const I18N = {
     ru: {
-        subtitle: "Правовая помощь мигрантам", greeting: "Добрый день", request_title: "Карточка",
+        subtitle: "Правовая помощь мигрантам", greeting: "Добрый день",
+        welcome: "Добро пожаловать!", slogan: "Ваши права. Ваша уверенность.", start: "Начать",
+        brand: "Мигрант ID", id_card: "Карточка абонента", not_id: "Не является удостоверением личности",
+        theme: "Тема оформления", theme_system: "Как в системе", theme_light: "Светлая", theme_dark: "Тёмная",
+        request_title: "Карточка",
         fio: "ФИО", birth: "Дата рождения", entry: "Дата въезда в РФ",
         fio_error: "Укажите фамилию и имя.",
         date_error: "Проверьте даты: они не могут быть в будущем, въезд не раньше рождения.",
@@ -65,7 +69,11 @@ const I18N = {
         faq_ban_t: "Запрет на въезд", faq_ban_d: "Запрет на въезд и выдворение — разные решения. Возможности зависят от основания и даты."
     },
     tg: {
-        subtitle: "Ёрии ҳуқуқӣ ба муҳоҷирон", greeting: "Рӯз ба хайр", request_title: "Корт",
+        subtitle: "Ёрии ҳуқуқӣ ба муҳоҷирон", greeting: "Рӯз ба хайр",
+        welcome: "Хуш омадед!", slogan: "Ҳуқуқҳои шумо. Боварии шумо.", start: "Оғоз",
+        brand: "Мигрант ID", id_card: "Корти муштарӣ", not_id: "Шаҳодатномаи шахсият нест",
+        theme: "Намуди экран", theme_system: "Система", theme_light: "Равшан", theme_dark: "Торик",
+        request_title: "Корт",
         fio: "Ному насаб", birth: "Санаи таваллуд", entry: "Санаи вуруд ба Русия",
         fio_error: "Насаб ва номро нависед.",
         date_error: "Санаҳоро санҷед: онҳо дар оянда нестанд, вуруд пеш аз таваллуд нест.",
@@ -105,7 +113,11 @@ const I18N = {
         faq_ban_t: "Манъи вуруд", faq_ban_d: "Манъи вуруд ва ихроҷ қарорҳои гуногунанд. Имконият аз асос ва сана вобаста аст."
     },
     uz: {
-        subtitle: "Migrantlar uchun huquqiy yordam", greeting: "Xayrli kun", request_title: "Karta",
+        subtitle: "Migrantlar uchun huquqiy yordam", greeting: "Xayrli kun",
+        welcome: "Xush kelibsiz!", slogan: "Huquqlaringiz. Ishonchingiz.", start: "Boshlash",
+        brand: "Migrant ID", id_card: "Abonent kartasi", not_id: "Shaxsni tasdiqlovchi hujjat emas",
+        theme: "Ko‘rinish", theme_system: "Tizim", theme_light: "Yorug‘", theme_dark: "Qorong‘i",
+        request_title: "Karta",
         fio: "F.I.Sh.", birth: "Tug‘ilgan sana", entry: "Rossiyaga kirgan sana",
         fio_error: "Familiya va ismni yozing.",
         date_error: "Sanalarni tekshiring: kelajakda bo‘lmasin, kirish tug‘ilishdan oldin bo‘lmasin.",
@@ -145,7 +157,11 @@ const I18N = {
         faq_ban_t: "Kirish taqiqi", faq_ban_d: "Kirish taqiqi va chiqarib yuborish turli qarorlar. Imkoniyat asos va sanaga bog‘liq."
     },
     ky: {
-        subtitle: "Мигранттарга укуктук жардам", greeting: "Кутмандуу күн", request_title: "Карта",
+        subtitle: "Мигранттарга укуктук жардам", greeting: "Кутмандуу күн",
+        welcome: "Кош келиңиз!", slogan: "Укуктарыңыз. Ишенимиңиз.", start: "Баштоо",
+        brand: "Мигрант ID", id_card: "Абонент картасы", not_id: "Өздүк күбөлүк эмес",
+        theme: "Көрүнүш", theme_system: "Система", theme_light: "Жарык", theme_dark: "Караңгы",
+        request_title: "Карта",
         fio: "Аты-жөнү", birth: "Туулган күнү", entry: "Россияга кирген күнү",
         fio_error: "Фамилия менен атты жазыңыз.",
         date_error: "Күндөрдү текшериңиз: келечекте болбосун, кирүү туулган күндөн эрте болбосун.",
@@ -185,7 +201,11 @@ const I18N = {
         faq_ban_t: "Кирүүгө тыюу", faq_ban_d: "Кирүүгө тыюу жана чыгарып жиберүү ар башка чечимдер. Мүмкүнчүлүк негизге жана күнгө жараша."
     },
     az: {
-        subtitle: "Miqrantlar üçün hüquqi yardım", greeting: "Salam", request_title: "Kart",
+        subtitle: "Miqrantlar üçün hüquqi yardım", greeting: "Salam",
+        welcome: "Xoş gəlmisiniz!", slogan: "Hüquqlarınız. İnamınız.", start: "Başla",
+        brand: "Miqrant ID", id_card: "Abonent kartı", not_id: "Şəxsiyyət vəsiqəsi deyil",
+        theme: "Görünüş", theme_system: "Sistem", theme_light: "İşıqlı", theme_dark: "Qaranlıq",
+        request_title: "Kart",
         fio: "Soyad, ad, ata adı", birth: "Doğum tarixi", entry: "Rusiyaya giriş tarixi",
         fio_error: "Soyad və adı yazın.",
         date_error: "Tarixləri yoxlayın: gələcəkdə olmasın, giriş doğumdan əvvəl olmasın.",
@@ -225,7 +245,11 @@ const I18N = {
         faq_ban_t: "Giriş qadağası", faq_ban_d: "Giriş qadağası və çıxarılma fərqli qərarlardır. İmkan əsasdan və tarixdən asılıdır."
     },
     en: {
-        subtitle: "Legal help for migrants", greeting: "Good day", request_title: "Your card",
+        subtitle: "Legal help for migrants", greeting: "Good day",
+        welcome: "Welcome!", slogan: "Your rights. Your confidence.", start: "Start",
+        brand: "Migrant ID", id_card: "Subscriber card", not_id: "This is not an identity document",
+        theme: "Appearance", theme_system: "System", theme_light: "Light", theme_dark: "Dark",
+        request_title: "Your card",
         fio: "Full name", birth: "Date of birth", entry: "Date of entry into Russia",
         fio_error: "Enter your surname and given name.",
         date_error: "Check the dates: they cannot be in the future, and entry cannot be before birth.",
@@ -323,9 +347,12 @@ function applyTexts() {
     });
     const topicNow = document.getElementById("appTopic")?.value;
     const urgNow = document.getElementById("appUrgency")?.value;
+    document.documentElement.lang = uiLang;
     const firstName = tg.initDataUnsafe?.user?.first_name || "";
     const greeting = document.getElementById("greeting");
-    if (greeting) greeting.textContent = firstName ? `${tr("greeting")}, ${firstName}` : tr("greeting");
+    if (greeting) greeting.textContent = tr("welcome");
+    const hello = document.getElementById("home-hello");
+    if (hello) hello.textContent = firstName ? `${tr("greeting")}, ${firstName}` : tr("greeting");
     fillSelect(document.getElementById("appLang"), LANGS, (code) => LANG_NAMES[code], uiLang);
     fillSelect(document.getElementById("appTopic"), TOPICS, (code) => tr("topic_" + code), topicNow || db.tp || "patent");
     fillSelect(document.getElementById("appUrgency"), URG, (code) => tr("urg_" + code), urgNow || db.ug || "normal");
@@ -342,18 +369,15 @@ function setLang(code) {
 }
 
 function renderDynamic() {
-    const hasRequest = db.ok === 1 && db.tp;
     const status = STATUSES.includes(db.st) ? db.st : "new";
     const statusIndex = Math.max(STATUSES.indexOf(status), 0);
 
     const homeTitle = document.getElementById("home-title");
     const homeBadge = document.getElementById("home-badge");
     const homeQuestion = document.getElementById("home-question");
-    const progress = document.getElementById("home-progress");
     if (homeTitle) homeTitle.textContent = topicTitle(db.tp);
     if (homeBadge) homeBadge.textContent = tr("st_" + status);
     if (homeQuestion) homeQuestion.textContent = db.q || "";
-    if (progress) progress.style.width = hasRequest ? `${((statusIndex + 1) / STATUSES.length) * 100}%` : "0%";
     const openCase = document.getElementById("open-case");
     if (openCase) openCase.textContent = tr("open_case");
 
@@ -366,11 +390,10 @@ function renderDynamic() {
         if (rows.length) {
             attentionBox.style.display = "block";
             attention.innerHTML = rows.map((row) => (
-                `<div class="task-item" data-upload="${esc(row.value)}" data-kind="${row.kind}" style="cursor:pointer;">
-                    <div class="task-icon">📎</div>
-                    <div class="task-info"><h4>${esc(row.kind === "doc" ? tr("doc_needed") : tr("lawyer_request"))}</h4><p>${esc(row.label)}</p></div>
-                    <div class="arrow">></div>
-                </div>`
+                `<button type="button" class="task-item" data-upload="${esc(row.value)}" data-kind="${row.kind}">
+                    <span class="task-icon" aria-hidden="true"></span>
+                    <span class="task-info"><h4>${esc(row.kind === "doc" ? tr("doc_needed") : tr("lawyer_request"))}</h4><p>${esc(row.label)}</p></span>
+                </button>`
             )).join("");
         } else {
             attentionBox.style.display = "none";
@@ -431,7 +454,7 @@ function renderDynamic() {
         if (db.d && db.d.length) {
             docsList.innerHTML = db.d.map((doc) => {
                 const title = DOCS.includes(doc.k) ? docTitle(doc.k) : (doc.k || tr("other_doc"));
-                return `<div class="task-item"><div class="task-icon">📄</div><div class="task-info"><h4>${esc(title)}</h4><p>${esc(tr("uploaded"))}: ${esc(doc.dt || "")}</p></div></div>`;
+                return `<div class="task-item"><span class="task-icon" aria-hidden="true"></span><div class="task-info"><h4>${esc(title)}</h4><p>${esc(tr("uploaded"))}: ${esc(doc.dt || "")}</p></div></div>`;
             }).join("");
         } else {
             docsList.innerHTML = `<div class="card dark-card" style="text-align:center;">${esc(tr("no_docs"))}</div>`;
@@ -448,8 +471,15 @@ function renderDynamic() {
     setText("profile-entry", showDate(db.ed));
     setText("profile-phone", db.ph);
     setText("profile-lang", db.lang ? (LANG_NAMES[db.lang] || db.lang) : "");
-    setText("profile-topic", db.tp ? topicTitle(db.tp) : "");
-    setText("profile-urgency", db.ug ? tr("urg_" + db.ug) : "");
+    const cardName = db.fio || tr("not_set");
+    setText("home-card-name", db.fio);
+    setText("profile-card-name", db.fio);
+    if (!db.fio) {
+        const homeName = document.getElementById("home-card-name");
+        const profileName = document.getElementById("profile-card-name");
+        if (homeName) homeName.textContent = cardName;
+        if (profileName) profileName.textContent = cardName;
+    }
 }
 
 function showDate(iso) {
@@ -471,9 +501,46 @@ function validLifeDate(value) {
 function switchTab(tabId, navElement) {
     document.querySelectorAll(".tab-content").forEach((tab) => tab.classList.remove("active"));
     document.getElementById(tabId).classList.add("active");
-    document.querySelectorAll(".nav-item").forEach((item) => item.classList.remove("active"));
-    if (navElement) navElement.classList.add("active");
+    document.querySelectorAll(".nav-item").forEach((item) => {
+        item.classList.remove("active");
+        item.removeAttribute("aria-current");
+    });
+    if (navElement) {
+        navElement.classList.add("active");
+        navElement.setAttribute("aria-current", "page");
+    }
     window.scrollTo(0, 0);
+}
+
+function resolvedTheme(choice) {
+    if (choice === "light" || choice === "dark") return choice;
+    return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function applyTheme(choice) {
+    const mode = choice || localStorage.getItem("ui_theme") || "system";
+    document.documentElement.dataset.theme = resolvedTheme(mode);
+    document.querySelectorAll("[data-theme-choice]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.themeChoice === mode);
+    });
+}
+
+function leaveSplash() {
+    const splash = document.getElementById("splash-screen");
+    const main = document.getElementById("main-app");
+    const next = db.ok === 1 && db.tp ? main : document.getElementById("request-block");
+    if (splash) {
+        splash.classList.remove("active");
+        splash.style.display = "none";
+    }
+    if (next === main) {
+        next.style.display = "flex";
+        next.classList.add("active");
+        next.style.opacity = "1";
+    } else if (next) {
+        next.style.display = "block";
+        next.style.opacity = "1";
+    }
 }
 
 function goToUpload(value) {
@@ -520,9 +587,19 @@ document.addEventListener("DOMContentLoaded", () => {
     document.getElementById("appBirth").max = todayIso;
     document.getElementById("appEntry").max = todayIso;
     buildSwitches();
+    applyTheme();
     applyTexts();
+    window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+        if ((localStorage.getItem("ui_theme") || "system") === "system") applyTheme("system");
+    });
 
     document.body.addEventListener("click", (event) => {
+        const themeBtn = event.target.closest("[data-theme-choice]");
+        if (themeBtn) {
+            localStorage.setItem("ui_theme", themeBtn.dataset.themeChoice);
+            applyTheme(themeBtn.dataset.themeChoice);
+            return;
+        }
         const langBtn = event.target.closest("[data-lang]");
         if (langBtn) {
             setLang(langBtn.dataset.lang);
@@ -535,7 +612,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const upload = event.target.closest("[data-upload]");
         if (upload) goToUpload(upload.dataset.upload);
-        if (event.target.id === "open-case") switchTab("tab-case", document.querySelector('[data-tab="tab-case"]'));
+        if (event.target.closest("#open-case")) switchTab("tab-case", document.querySelector('[data-tab="tab-case"]'));
     });
 
     document.getElementById("appLang").addEventListener("change", (event) => setLang(event.target.value));
@@ -544,6 +621,7 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("customDocGroup").style.display = custom ? "flex" : "none";
         document.getElementById("documentDescription").required = custom;
     });
+    document.getElementById("start-btn").addEventListener("click", leaveSplash);
     document.getElementById("chat-btn").addEventListener("click", () => {
         if (db.chat === 1) tg.sendData(JSON.stringify({ action: "enter_chat" }));
     });
@@ -571,6 +649,7 @@ document.addEventListener("DOMContentLoaded", () => {
             return;
         }
         error.textContent = "";
+        event.target.querySelector(".submit-btn").disabled = true;
         tg.sendData(JSON.stringify({
             action: "submit_request",
             fio,
@@ -594,22 +673,5 @@ document.addEventListener("DOMContentLoaded", () => {
         tg.sendData(JSON.stringify({ action: "upload_document", description }));
     });
 
-    setTimeout(() => {
-        const splash = document.getElementById("splash-screen");
-        const next = db.ok === 1 && db.tp ? document.getElementById("main-app") : document.getElementById("request-block");
-        if (splash) splash.style.opacity = "0";
-        setTimeout(() => {
-            if (splash) {
-                splash.classList.remove("active");
-                splash.style.display = "none";
-            }
-            if (next === document.getElementById("main-app")) {
-                next.style.display = "flex";
-                next.style.opacity = "1";
-            } else {
-                next.style.display = "block";
-                next.style.opacity = "1";
-            }
-        }, 400);
-    }, 1200);
+    if (localStorage.getItem("ui_lang") && db.ok === 1 && db.tp) leaveSplash();
 });
