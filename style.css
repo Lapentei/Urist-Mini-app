@@ -199,6 +199,7 @@ header {
 
 .input-group input[type="text"],
 .input-group input[type="tel"],
+.input-group input[type="date"],
 .input-group input[type="file"] {
     background-color: var(--card-bg);
     border: 1px solid var(--border-color);
@@ -211,7 +212,8 @@ header {
 }
 
 .input-group input[type="text"]:focus,
-.input-group input[type="tel"]:focus {
+.input-group input[type="tel"]:focus,
+.input-group input[type="date"]:focus {
     border-color: var(--gold);
     box-shadow: 0 0 0 2px rgba(154, 66, 34, 0.1);
 }
@@ -389,3 +391,122 @@ header {
     border-color: var(--gold);
     box-shadow: 0 0 0 2px rgba(154, 66, 34, 0.1);
 }
+
+.input-group textarea,
+.form-select,
+.input-group input {
+    user-select: text;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input-group textarea {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+    min-height: 96px;
+    resize: vertical;
+    outline: none;
+}
+
+.input-group textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 2px rgba(154, 66, 34, 0.1);
+}
+
+.lang-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    justify-content: center;
+    margin-top: 18px;
+}
+
+.lang-switch button {
+    border: 1px solid rgba(154, 66, 34, 0.45);
+    background: transparent;
+    color: inherit;
+    border-radius: 8px;
+    padding: 6px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.lang-switch button.active {
+    background: var(--gold);
+    color: #fff;
+    border-color: var(--gold);
+}
+
+.check-row {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    font-size: 13px;
+    line-height: 1.4;
+    margin: 8px 0 4px;
+}
+
+.check-row input { margin-top: 2px; width: auto; }
+
+.disclaimer {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.45;
+    margin: 0 0 16px;
+}
+
+.form-error {
+    color: #9a4222;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 8px 0 0;
+}
+
+.faq-item {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.faq-item p { margin: 8px 0 0; font-size: 13px; color: var(--text-muted); line-height: 1.45; }
+
+#request-block {
+    display: none;
+    padding: 20px 20px 30px;
+    background: var(--bg-color);
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+#request-block header { margin-bottom: 20px; }
+
+.phone-hint { margin: 8px 0 0; }
+
+.site-link {
+    display: block;
+    margin-bottom: 10px;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: 600;
+    text-align: center;
+    background: var(--bg-color);
+}
+
+.site-link:last-of-type { margin-bottom: 0; }
